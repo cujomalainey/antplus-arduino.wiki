@@ -4,6 +4,7 @@ Here is the current version of the ANT+ profiles built into the repository.
 |-------------------------------|-------------|--------------------------|
 |Bicycle Power                  |N/A          |N/A                       |
 |Bicycle Speed and Cadence      |N/A          |N/A                       |
+|Bike Lights                    |N/A          |N/A                       |
 |Bike Radar                     |N/A          |N/A                       |
 |Blood Pressure                 |N/A          |N/A                       |
 |Controls                       |N/A          |N/A                       |
