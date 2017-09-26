@@ -23,4 +23,4 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Suspension                     |N/A          |N/A                       |
 |Sync                           |N/A          |N/A                       |
 |Tracker                        |N/A          |N/A                       |
-|Weight Scale                   |N/A          |                          |
+|Weight Scale                   |N/A          |N/A                       |
