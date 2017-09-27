@@ -25,4 +25,9 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Tracker                        |N/A          |N/A                       |
 |Weight Scale                   |N/A          |N/A                       |
 
+Other Relevant Documents
+|Document                       |Version Built|Newest Version of Profile?|
+|-------------------------------|-------------|--------------------------|
+|Common DataPages               |3.1          |Yes                       |
+
 Latest versions last updated Sept 25, 2017
