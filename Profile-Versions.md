@@ -33,3 +33,4 @@ Other Relevant Documents
 |Message Protocol and Usage*    |5.1          |Yes                       |
 
 Latest versions last updated Sept 25, 2017
+*Applies to ANT-arduino library, not ANTPLUS-arduino
