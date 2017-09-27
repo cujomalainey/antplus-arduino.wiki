@@ -26,8 +26,10 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Weight Scale                   |N/A          |N/A                       |
 
 Other Relevant Documents
+
 |Document                       |Version Built|Newest Version of Profile?|
 |-------------------------------|-------------|--------------------------|
 |Common DataPages               |3.1          |Yes                       |
+|Message Protocol and Usage*    |5.1          |Yes                       |
 
 Latest versions last updated Sept 25, 2017
