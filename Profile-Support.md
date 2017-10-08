@@ -13,8 +13,10 @@
 |Bike Radar                     |Radar Monitor      |Not Implemented|                                   |N/A                         |
 |Bike Radar                     |Radar Sensor       |Not Implemented|                                   |N/A                         |
 |Blood Pressure                 |                   |Not Implemented|                                   |N/A                         |
-|Controls                       |                   |Not Implemented|                                   |N/A                         |
-|Dropper Seatpost               |                   |Not Implemented|                                   |N/A                         |
+|Controls                       |Controllable       |Not Implemented|                                   |N/A                         |
+|Controls                       |Controller         |Not Implemented|                                   |N/A                         |
+|Dropper Seatpost               |Controller         |Not Implemented|                                   |N/A                         |
+|Dropper Seatpost               |Seatpost           |Not Implemented|                                   |N/A                         |
 |Environment                    |Environment Monitor|Not Implemented|                                   |N/A                         |
 |Environment                    |Environment Sensor |Not Implemented|                                   |N/A                         |
 |Fitness Equipment              |                   |Not Implemented|                                   |N/A                         |
@@ -30,5 +32,6 @@
 |Stride Based Speed and Distance|                   |Not Implemented|                                   |N/A                         |
 |Suspension                     |                   |Not Implemented|                                   |N/A                         |
 |Sync                           |                   |Not Implemented|                                   |N/A                         |
-|Tracker                        |                   |Not Implemented|                                   |N/A                         |
+|Tracker                        |Display            |Not Implemented|                                   |N/A                         |
+|Tracker                        |Tracker            |Not Implemented|                                   |N/A                         |
 |Weight Scale                   |                   |Not Implemented|                                   |N/A                         |
