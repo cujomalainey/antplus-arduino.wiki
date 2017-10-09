@@ -8,8 +8,7 @@
 |Bicycle Speed and Cadence      |Combined Sensor     |Not Implemented|                                   |N/A                         |
 |Bicycle Speed and Cadence      |Speed Display       |Not Implemented|                                   |N/A                         |
 |Bicycle Speed and Cadence      |Speed Sensor        |Not Implemented|                                   |N/A                         |
-|Bike Lights                    |Bike Light          |Not Implemented|                                   |N/A                         |
-|Bike Lights                    |Light Remote        |Not Implemented|                                   |N/A                         |
+|Bike Lights                    |                    |Not Implemented|                                   |N/A                         |
 |Bike Radar                     |Display             |Not Implemented|                                   |N/A                         |
 |Bike Radar                     |Sensor              |Not Implemented|                                   |N/A                         |
 |Blood Pressure                 |Monitor             |Not Implemented|                                   |N/A                         |
@@ -42,8 +41,11 @@
 |Shifting                       |Display             |Not Implemented|                                   |N/A                         |
 |Stride Based Speed and Distance|Display             |Not Implemented|                                   |N/A                         |
 |Stride Based Speed and Distance|Monitor             |Not Implemented|                                   |N/A                         |
-|Suspension                     |                    |Not Implemented|                                   |N/A                         |
-|Sync                           |                    |Not Implemented|                                   |N/A                         |
+|Suspension                     |Display             |Not Implemented|                                   |N/A                         |
+|Suspension                     |Sensor              |Not Implemented|                                   |N/A                         |
+|Sync                           |Host                |Not Implemented|                                   |N/A                         |
+|Sync                           |Client              |Not Implemented|                                   |N/A                         |
 |Tracker                        |Display             |Not Implemented|                                   |N/A                         |
 |Tracker                        |Tracker             |Not Implemented|                                   |N/A                         |
-|Weight Scale                   |                    |Not Implemented|                                   |N/A                         |
+|Weight Scale                   |Display             |Not Implemented|                                   |N/A                         |
+|Weight Scale                   |Scale               |Not Implemented|                                   |N/A                         |
