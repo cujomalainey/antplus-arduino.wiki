@@ -26,8 +26,8 @@
 |Fitness Equipment              |Real Time Equipment |Not Implemented|                                   |N/A                         |
 |Geocache                       |Device              |Not Implemented|                                   |N/A                         |
 |Geocache                       |Display             |Not Implemented|                                   |N/A                         |
-|Heart rate                     |Display             |Completed      |profiles/heart-rate/display        |0.1.0                       |
-|Heart rate                     |Monitor             |In Development |profiles/heart-rate/monitor        |N/A                         |
+|Heart rate                     |Display             |Completed      |profiles/heart-rate/display        |N/A                         |
+|Heart rate                     |Monitor             |In Development |profiles/heart-rate/monitor        |0.1.0                       |
 |Light Electric Vehicle         |Display             |Not Implemented|                                   |N/A                         |
 |Light Electric Vehicle         |Vehicle             |Not Implemented|                                   |N/A                         |
 |Multi-Sport Speed and Distance |Display             |Not Implemented|                                   |N/A                         |
