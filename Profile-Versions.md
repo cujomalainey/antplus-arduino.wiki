@@ -9,7 +9,7 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Blood Pressure                 |N/A          |N/A                       |
 |Controls                       |N/A          |N/A                       |
 |Dropper Seatpost               |N/A          |N/A                       |
-|Environment                    |N/A          |N/A                       |
+|Environment                    |v1.0         |Yes                       |
 |Fitness Equipment              |N/A          |N/A                       |
 |Geocache                       |N/A          |N/A                       |
 |Heart Rate                     |v2.1         |Yes                       |
