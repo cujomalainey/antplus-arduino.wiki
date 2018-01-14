@@ -18,7 +18,7 @@
 |Dropper Seatpost               |Controller          |Not Implemented|                                   |N/A                         |
 |Dropper Seatpost               |Seatpost            |Not Implemented|                                   |N/A                         |
 |Environment                    |Display             |In Development |profiles/environment/display       |N/A                         |
-|Environment                    |Monitor             |Not Implemented|                                   |N/A                         |
+|Environment                    |Monitor             |Not Implemented|profiles/environment/monitor       |N/A                         |
 |Fitness Equipment              |ANT-FS Display      |Not Implemented|                                   |N/A                         |
 |Fitness Equipment              |ANT-FS Equipment    |Not Implemented|                                   |N/A                         |
 |Fitness Equipment              |Background Scan     |Not Implemented|                                   |N/A                         |
