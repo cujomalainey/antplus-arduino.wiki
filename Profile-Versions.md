@@ -3,7 +3,7 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Profile                        |Version Built|Newest Version of Profile?|
 |-------------------------------|-------------|--------------------------|
 |Bicycle Power                  |N/A          |N/A                       |
-|Bicycle Speed and Cadence      |N/A          |N/A                       |
+|Bicycle Speed and Cadence      |v2.1         |Yes                       |
 |Bike Lights                    |N/A          |N/A                       |
 |Bike Radar                     |N/A          |N/A                       |
 |Blood Pressure                 |N/A          |N/A                       |
