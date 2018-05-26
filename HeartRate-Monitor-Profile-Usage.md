@@ -18,6 +18,6 @@ This flag will activate the extended features (sports modes) of the profile. Thi
 
 If swimming mode is supported then datapage 5 (Swim Interval Summary) must also be enabled via the `createHeartRateSwimIntervalSummaryMsg` callback.
 
-## ANTPLUS_HEARTRATE_FLAGS_BATTERYSTATUS_SUPPORTED
+### ANTPLUS_HEARTRATE_FLAGS_BATTERYSTATUS_SUPPORTED
 
 This flag will enable datapage 7 (Battery Status) in the background datapage rotation and therefore begin calling the `createHeartRateBatteryStatusMsg` callback.
