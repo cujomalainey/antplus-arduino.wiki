@@ -1,4 +1,8 @@
 # Flags
+
+## General Information
+The heart rate profile has the ability to enable and disable features that the end user may or may not want to implement. Below is a list of flags to enable various features such as specific datapages or sports modes. All "create" callbacks must be handled if not mentioned below. 
+
 * ANTPLUS_HEARTRATE_FLAGS_CUMULATIVEOPERATINGTIME_SUPPORTED
 * ANTPLUS_HEARTRATE_FLAGS_PREVIOUSHEARTBEAT_SUPPORTED
 * ANTPLUS_HEARTRATE_FLAGS_EXTENTED_FEATURES
