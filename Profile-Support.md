@@ -28,16 +28,18 @@
 |Geocache                       |Display             |Not Implemented|                                          |N/A                         |
 |Heart rate                     |Display             |Completed      |profiles/heart-rate/display               |0.2.0                       |
 |Heart rate                     |Monitor             |In Development |profiles/heart-rate/monitor               |N/A                         |
-|Light Electric Vehicle         |Display             |Not Implemented|                                          |N/A                         |
+|Legacy Fitness Equipment       |                    |Not Implemented|                                          |N/A                         |
+|Light Electric Vehicle         |Display             |In Development |profiles/lev/display                      |N/A                         |
 |Light Electric Vehicle         |Vehicle             |Not Implemented|                                          |N/A                         |
 |Multi-Sport Speed and Distance |Display             |Not Implemented|                                          |N/A                         |
 |Multi-Sport Speed and Distance |Monitor             |Not Implemented|                                          |N/A                         |
 |Muscle Oxygen                  |Display             |Not Implemented|                                          |N/A                         |
-|Muscle Oxygen                  |Monitor             |Not Implemented|                                          |N/A                         |
+|Muscle Oxygen                  |Monitor             |In Development |profiles/moxy/monitor                     |N/A                         |
 |Racquet                        |Display             |Not Implemented|                                          |N/A                         |
 |Racquet                        |Sensor              |Not Implemented|                                          |N/A                         |
-|Running Dynamics               |                    |Not Implemented|                                          |N/A                         |
-|Shifting                       |Device              |Not Implemented|                                          |N/A                         |
+|Running Dynamics               |Display             |Not Implemented|                                          |N/A                         |
+|Running Dynamics               |Sensor              |Not Implemented|                                          |N/A                         |
+|Shifting                       |Device              |In Development |profiles/shifting/shifter                 |N/A                         |
 |Shifting                       |Display             |Not Implemented|                                          |N/A                         |
 |Stride Based Speed and Distance|Display             |Not Implemented|                                          |N/A                         |
 |Stride Based Speed and Distance|Monitor             |Not Implemented|                                          |N/A                         |
