@@ -26,7 +26,7 @@
 |Fitness Equipment              |Real Time Equipment |Not Implemented|                                          |N/A                         |
 |Geocache                       |Device              |Not Implemented|                                          |N/A                         |
 |Geocache                       |Display             |Not Implemented|                                          |N/A                         |
-|Heart rate                     |Display             |Completed      |                                          |0.2.0                       |
+|Heart rate                     |Display             |Completed      |                                          |0.3.0                       |
 |Heart rate                     |Monitor             |In Development |profiles/heart-rate/monitor               |N/A                         |
 |Legacy Fitness Equipment       |                    |Not Implemented|                                          |N/A                         |
 |Light Electric Vehicle         |Display             |In Development |profiles/lev/display                      |N/A                         |
