@@ -13,7 +13,7 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Fitness Equipment              |N/A          |N/A                       |
 |Geocache                       |N/A          |N/A                       |
 |Heart Rate                     |v2.1         |Yes                       |
-|Light Electric Vehicle         |N/A          |N/A                       |
+|Light Electric Vehicle         |v1.1         |Yes                       |
 |Multi-Sport Speed and Distance |N/A          |N/A                       |
 |Muscle Oxygen                  |N/A          |N/A                       |
 |Racquet                        |N/A          |N/A                       |
