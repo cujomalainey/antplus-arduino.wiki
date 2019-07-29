@@ -29,7 +29,7 @@
 |Heart rate                     |Display             |Completed      |                                          |0.3.0                       |
 |Heart rate                     |Monitor             |In Development |profiles/heart-rate/monitor               |N/A                         |
 |Legacy Fitness Equipment       |                    |Not Implemented|                                          |N/A                         |
-|Light Electric Vehicle         |Display             |In Development |profiles/lev/display                      |N/A                         |
+|Light Electric Vehicle         |Display             |In Testing     |                                          |N/A                         |
 |Light Electric Vehicle         |Vehicle             |Not Implemented|                                          |N/A                         |
 |Multi-Sport Speed and Distance |Display             |Not Implemented|                                          |N/A                         |
 |Multi-Sport Speed and Distance |Monitor             |Not Implemented|                                          |N/A                         |
