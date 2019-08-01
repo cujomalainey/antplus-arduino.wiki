@@ -27,7 +27,7 @@
 |Geocache                       |Device              |Not Implemented|                                          |N/A                         |
 |Geocache                       |Display             |Not Implemented|                                          |N/A                         |
 |Heart rate                     |Display             |Completed      |                                          |0.3.0                       |
-|Heart rate                     |Monitor             |In Development |profiles/heart-rate/monitor               |N/A                         |
+|Heart rate                     |Monitor             |In Testing     |                                          |N/A                         |
 |Legacy Fitness Equipment       |                    |Not Implemented|                                          |N/A                         |
 |Light Electric Vehicle         |Display             |In Testing     |                                          |N/A                         |
 |Light Electric Vehicle         |Vehicle             |Not Implemented|                                          |N/A                         |
