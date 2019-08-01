@@ -1,2 +1,2 @@
 * [Developing Master Profiles](https://github.com/cujomalainey/antplus-arduino/wiki/Developing-Master-Profiles)
-  * HeartRate Monitor
+  * [HeartRate Monitor](https://github.com/cujomalainey/antplus-arduino/wiki/HeartRate-Monitor-Profile)
