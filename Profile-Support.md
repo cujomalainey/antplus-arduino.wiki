@@ -27,9 +27,9 @@
 |Geocache                       |Device              |Not Implemented|                                          |N/A                         |
 |Geocache                       |Display             |Not Implemented|                                          |N/A                         |
 |Heart rate                     |Display             |Completed      |                                          |0.3.0                       |
-|Heart rate                     |Monitor             |In Testing     |                                          |N/A                         |
+|Heart rate                     |Monitor             |Completed      |                                          |1.0.0                       |
 |Legacy Fitness Equipment       |                    |Not Implemented|                                          |N/A                         |
-|Light Electric Vehicle         |Display             |In Testing     |                                          |N/A                         |
+|Light Electric Vehicle         |Display             |Completed      |                                          |1.0.0                       |
 |Light Electric Vehicle         |Vehicle             |Not Implemented|                                          |N/A                         |
 |Multi-Sport Speed and Distance |Display             |Not Implemented|                                          |N/A                         |
 |Multi-Sport Speed and Distance |Monitor             |Not Implemented|                                          |N/A                         |
