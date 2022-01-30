@@ -18,7 +18,7 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Muscle Oxygen                  |v1.1         |Yes                       |
 |Racquet                        |N/A          |N/A                       |
 |Running Dynamics               |N/A          |N/A                       |
-|Shifting                       |v1.0         |N/A                       |
+|Shifting                       |v1.0         |Yes                       |
 |Stride Based Speed and Distance|N/A          |N/A                       |
 |Suspension                     |N/A          |N/A                       |
 |Sync                           |N/A          |N/A                       |
