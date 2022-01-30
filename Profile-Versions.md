@@ -10,7 +10,7 @@ Here is the current version of the ANT+ profiles built into the repository.
 |Controls                       |N/A          |N/A                       |
 |Dropper Seatpost               |N/A          |N/A                       |
 |Environment                    |v1.0         |Yes                       |
-|Fitness Equipment              |v4.2         |Yes                       |
+|Fitness Equipment              |v4.2         |No                        |
 |Geocache                       |N/A          |N/A                       |
 |Heart Rate                     |v2.1         |Yes                       |
 |Light Electric Vehicle         |v1.1         |Yes                       |
