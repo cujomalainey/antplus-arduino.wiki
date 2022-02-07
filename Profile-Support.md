@@ -18,11 +18,11 @@
 |Dropper Seatpost               |Controller          |Not Implemented|                                          |N/A                         |
 |Dropper Seatpost               |Seatpost            |Not Implemented|                                          |N/A                         |
 |Environment                    |Display             |Completed      |                                          |1.2.0                       |
-|Environment                    |Monitor             |Completed      |                                          |1.2.0                         |
+|Environment                    |Monitor             |Not Implemented|                                          |N/A                         |
 |Fitness Equipment              |ANT-FS Display      |Not Implemented|                                          |N/A                         |
 |Fitness Equipment              |ANT-FS Equipment    |Not Implemented|                                          |N/A                         |
 |Fitness Equipment              |Background Scan     |Not Implemented|                                          |N/A                         |
-|Fitness Equipment              |Real Time Display   |Completed      |                                          |1.2.0                         |
+|Fitness Equipment              |Real Time Display   |Completed      |                                          |1.2.0                       |
 |Fitness Equipment              |Real Time Equipment |Not Implemented|                                          |N/A                         |
 |Geocache                       |Device              |Not Implemented|                                          |N/A                         |
 |Geocache                       |Display             |Not Implemented|                                          |N/A                         |
